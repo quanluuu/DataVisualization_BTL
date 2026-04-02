@@ -1,0 +1,7 @@
+SIRE: NGỰA BỐ
+DAM: NGỰA MẸ
+HORSE: NGỰA ĐỰC (CHƯA THIẾN) > 4 TUỔI
+GELDING: NGỰA ĐỰC (ĐÃ THIẾN) > 4 TUỔI
+MARE: NGỰA CÁI > 4 TUỔI
+COLT: NGỰA ĐỰC < 4 TUỔI
+FILLY: NGỰA CÁI < 4 TUỔI
